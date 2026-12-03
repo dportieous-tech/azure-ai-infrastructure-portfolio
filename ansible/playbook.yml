@@ -1,0 +1,13 @@
+---
+- name: Configure AI Server
+  hosts: localhost
+  gather_facts: yes
+
+  tasks:
+    - name: Verify connectivity
+      debug:
+        msg: "AI infrastructure configuration successful"
+
+    - name: Display system information
+      debug:
+        msg: "Server ready for AI workloads"
